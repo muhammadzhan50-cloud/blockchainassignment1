@@ -15,3 +15,5 @@
 - Assignment 2 setup: discussed branch strategy, .gitignore, and importing myhash.py / merkle.py.
 
 - Task 1 (crypto_rsa.py): generated and revised RSA, mod_exp, egcd, mod_inv, and Miller-Rabin implementation without prohibited built-ins; manual review required before defense.
+
+- Task 2 (sign_verify.py): generated digital signature and verification module using custom RSA (crypto_rsa.py) and myhash.py; manual review required before defense.
