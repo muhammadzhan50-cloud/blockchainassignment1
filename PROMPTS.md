@@ -12,3 +12,4 @@
   - Task 5 (verify.py): neural (chain verification checks)
   - Task 6 (main.py): auto (console menu interface)
   - Tests (test_blockchain.py): [AI] (unit tests)
+- Assignment 2 setup: discussed branch strategy, .gitignore, and importing myhash.py / merkle.py.
