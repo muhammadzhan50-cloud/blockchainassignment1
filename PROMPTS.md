@@ -13,3 +13,5 @@
   - Task 6 (main.py): auto (console menu interface)
   - Tests (test_blockchain.py): [AI] (unit tests)
 - Assignment 2 setup: discussed branch strategy, .gitignore, and importing myhash.py / merkle.py.
+
+- Task 1 (crypto_rsa.py): generated and revised RSA, mod_exp, egcd, mod_inv, and Miller-Rabin implementation without prohibited built-ins; manual review required before defense.
